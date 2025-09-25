@@ -1,1 +1,7 @@
-# Connectors
+# FastAsFuck
+## Protections
+* [Anti-DDOS](https://github.com/fastasfuck-net/docs/wiki/)
+* Anti-VPN
+* Anti-Bot (planned)
+
+
